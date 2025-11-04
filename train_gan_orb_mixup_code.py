@@ -91,7 +91,6 @@ def trian_gan():
             lr_d = 0.001 * decay_factor
             lr_c = 0.0001 * decay_factor
 
-            # 更新学习率
             update_lr(optimizer_g1, lr_g)
             update_lr(optimizer_g2, lr_g)
             update_lr(optimizer_d1, lr_d)
@@ -418,3 +417,4 @@ def trian_gan():
 
 if __name__ == '__main__':
     trian_gan()
+
